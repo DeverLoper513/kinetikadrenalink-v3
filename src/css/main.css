@@ -18,6 +18,9 @@
 a{
   text-decoration: none;
 }
+a#yotpo-widget-btn{
+  text-decoration: none !important;
+}
 a.yotpo-sr-bottom-line-summary {
     text-decoration: none;
 }
