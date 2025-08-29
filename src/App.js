@@ -12,7 +12,7 @@ function App() {
   let InstanceId_Widget = "1196025";
   let InstanceId_QA = "";
   let InstanceId_SEO = "1196027";
-  let InstanceId_Carousel = "";
+  let InstanceId_Carousel = "1202445";
   let InstanceId_StarRating = "1196026";
   let InstanceId_PromotedProd = "";
   let InstanceId_UgcGallery = "";
